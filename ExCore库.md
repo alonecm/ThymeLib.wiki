@@ -1,6 +1,6 @@
 |函数名|参数和参数解释|说明|
 |:------------:|---------|-----|
-|extendFor|exeBlolowerk(执行块)    <br>upper(循环次数上限)<br>lower(循环次数下限)|详见脚本教程|
+|extendFor|exeBlolowerk(执行块)&nbsp;&nbsp;&nbsp;<br>upper(循环次数上限)<br>lower(循环次数下限)|详见脚本教程|
 |sFor|code(执行块)<br>upper(循环次数上限)<br>lower(循环次数下限)|取不到上限且不会多执行一次的循环|
 |xFor|code(执行块)<br>upper(循环次数上限)<br>lower(循环次数下限)|一定能执行一次且能取到上限|
 |wFor|code(执行块)<br>upper(循环次数上限)<br>lower(循环次数下限)|取得到上限且不会多执行一次|
