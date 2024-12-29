@@ -1,1 +1,3 @@
-Welcome to the ThymeLib wiki!
+## 欢迎使用 ThymeLib WIKI
+这里将会为大家提供一个简单的库函数说明，方便各位使用者入门！
+如果由错误请大家指出，我会尽可能的修改
